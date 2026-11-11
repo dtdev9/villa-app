@@ -5,3 +5,4 @@ yarn-error.log
 /cypress/screenshots/
 env-config.js
 /__sapper__/
+config.bat
